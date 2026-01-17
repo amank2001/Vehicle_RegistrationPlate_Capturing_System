@@ -1,0 +1,31 @@
+Tech Stack
+
+FRONTEND:
+- Next.js 15.x (App Router)
+- React 19.x
+- TypeScript 5.x
+- Tailwind CSS 4.x
+- Shadcn/ui (latest)
+- WebSocket client: socket.io-client 4.x
+- State Management: Zustand 4.x or React Query 5.x
+
+BACKEND:
+- Python 3.12+
+- FastAPI 0.115+ 
+- Uvicorn (ASGI server)
+- SQLAlchemy 2.x (ORM)
+- Alembic (migrations)
+- Python-SocketIO 5.x
+- Pydantic 2.x (validation)
+
+AI/ML & Video Processing:
+- OpenCV 4.10+
+- Ultralytics YOLOv8/v9 (latest YOLO)
+- EasyOCR 1.7+
+- PyTorch 2.x
+- NumPy 2.x
+- Pillow 10.x
+
+DATABASE:
+- PostgreSQL 16.x
+- Redis 7.x

@@ -1,0 +1,245 @@
+2026-01-13 18:28:03.796 | INFO     | app.main:lifespan:48 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-13 18:28:03.799 | INFO     | app.main:create_storage_dirs:34 - Storage directories created
+2026-01-13 18:28:04.042 | INFO     | app.main:lifespan:51 - Database initialized
+2026-01-13 18:33:29.913 | INFO     | app.main:lifespan:58 - Shutting down application
+2026-01-14 07:23:36.473 | INFO     | app.services.alpr.service_manager:__init__:24 - ALPR Service Manager initialized
+2026-01-14 07:23:56.193 | INFO     | app.services.alpr.service_manager:__init__:24 - ALPR Service Manager initialized
+2026-01-14 07:23:56.538 | INFO     | app.main:lifespan:49 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-14 07:23:56.539 | INFO     | app.main:create_storage_dirs:34 - Storage directories created
+2026-01-14 07:23:56.703 | INFO     | app.main:lifespan:52 - Database initialized
+2026-01-14 07:24:03.835 | INFO     | app.services.alpr.service_manager:start:118 - Starting ALPR service...
+2026-01-14 07:24:03.836 | SUCCESS  | app.services.alpr.service_manager:start:123 - ALPR service started
+2026-01-14 07:24:03.859 | INFO     | app.services.alpr.service_manager:run_processor:105 - Starting ALPR processor in background...
+2026-01-14 07:24:03.860 | INFO     | app.services.video.stream_handler:__init__:30 - VideoStreamHandler initialized for: rtsp://username:password@192.168.1.100:554/stream
+2026-01-14 07:24:03.860 | INFO     | app.services.alpr.detector:__init__:34 - Initializing VehicleDetector - Device: cuda
+2026-01-14 07:24:09.404 | ERROR    | app.services.alpr.detector:_load_model:50 - Failed to load YOLO model: No CUDA GPUs are available
+2026-01-14 07:25:07.025 | INFO     | app.main:lifespan:60 - Shutting down application
+2026-01-14 09:45:46.807 | INFO     | app.services.alpr.service_manager:__init__:24 - ALPR Service Manager initialized
+2026-01-14 09:45:55.643 | INFO     | app.services.alpr.service_manager:__init__:24 - ALPR Service Manager initialized
+2026-01-14 09:45:55.934 | INFO     | app.main:lifespan:49 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-14 09:45:55.935 | INFO     | app.main:create_storage_dirs:34 - Storage directories created
+2026-01-14 09:45:56.145 | INFO     | app.main:lifespan:52 - Database initialized
+2026-01-14 09:46:09.026 | INFO     | app.services.alpr.service_manager:start:118 - Starting ALPR service...
+2026-01-14 09:46:09.027 | SUCCESS  | app.services.alpr.service_manager:start:123 - ALPR service started
+2026-01-14 09:46:09.029 | INFO     | app.services.alpr.service_manager:run_processor:105 - Starting ALPR processor in background...
+2026-01-14 09:46:09.029 | INFO     | app.services.video.stream_handler:__init__:30 - VideoStreamHandler initialized for: rtsp://username:password@192.168.1.100:554/stream
+2026-01-14 09:46:09.030 | INFO     | app.services.alpr.detector:__init__:34 - Initializing VehicleDetector - Device: cuda
+2026-01-14 09:46:09.224 | INFO     | app.services.alpr.detector:_load_model:47 - YOLO model loaded on CPU
+2026-01-14 09:46:09.224 | INFO     | app.services.alpr.ocr_engine:__init__:29 - Initializing OCR Engine - Languages: ['en'], GPU: True
+2026-01-14 09:46:15.298 | SUCCESS  | app.services.alpr.ocr_engine:_load_reader:40 - EasyOCR reader loaded successfully
+2026-01-14 09:46:15.298 | INFO     | app.services.alpr.direction_detector:__init__:33 - DirectionDetector initialized - Cooldown: 5s
+2026-01-14 09:46:15.299 | INFO     | app.services.alpr.processor:__init__:41 - ALPR Processor initialized
+2026-01-14 09:46:15.300 | INFO     | app.services.alpr.processor:start:183 - Starting ALPR processor...
+2026-01-14 09:46:46.219 | INFO     | app.services.video.stream_handler:connect:48 - Connecting to IP camera: rtsp://username:password@192.168.1.100:554/stream
+2026-01-14 09:46:46.222 | ERROR    | app.services.video.stream_handler:connect:55 - Failed to open video stream
+2026-01-14 09:46:46.223 | ERROR    | app.services.alpr.processor:start:187 - Failed to connect to video stream
+2026-01-14 09:53:06.843 | INFO     | app.main:lifespan:60 - Shutting down application
+2026-01-14 12:52:58.098 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-14 12:52:58.103 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 12:53:13.660 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-14 12:53:13.663 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 12:53:14.109 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 12:53:14.113 | INFO     | app.main:lifespan:54 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-14 12:53:14.113 | INFO     | app.main:create_storage_dirs:38 - Storage directories created
+2026-01-14 12:53:14.434 | INFO     | app.main:lifespan:57 - Database initialized
+2026-01-14 12:53:14.434 | INFO     | app.services.websocket.stats_broadcaster:start:114 - Stats broadcaster task created
+2026-01-14 12:53:14.435 | INFO     | app.main:lifespan:61 - Stats broadcaster started
+2026-01-14 12:53:14.435 | INFO     | app.services.websocket.stats_broadcaster:run:98 - Stats broadcaster started
+2026-01-14 12:53:58.398 | INFO     | app.main:lifespan:69 - Shutting down application
+2026-01-14 12:53:58.400 | INFO     | app.services.websocket.stats_broadcaster:stop:131 - Stats broadcaster stopped
+2026-01-14 13:46:59.361 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-14 13:46:59.364 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 13:47:06.874 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-14 13:47:06.878 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 13:47:07.215 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 13:47:07.217 | INFO     | app.main:lifespan:54 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-14 13:47:07.218 | INFO     | app.main:create_storage_dirs:38 - Storage directories created
+2026-01-14 13:47:07.444 | INFO     | app.main:lifespan:57 - Database initialized
+2026-01-14 13:47:07.445 | INFO     | app.services.websocket.stats_broadcaster:start:114 - Stats broadcaster task created
+2026-01-14 13:47:07.445 | INFO     | app.main:lifespan:61 - Stats broadcaster started
+2026-01-14 13:47:07.446 | INFO     | app.services.websocket.stats_broadcaster:run:98 - Stats broadcaster started
+2026-01-14 13:50:48.011 | INFO     | app.services.alpr.service_manager:start:145 - Starting ALPR service...
+2026-01-14 13:50:48.012 | SUCCESS  | app.services.alpr.service_manager:start:150 - ALPR service started
+2026-01-14 13:50:48.014 | INFO     | app.services.alpr.service_manager:run_processor:131 - Starting ALPR processor in background...
+2026-01-14 13:50:48.015 | INFO     | app.services.video.stream_handler:__init__:30 - VideoStreamHandler initialized for: rtsp://username:password@192.168.1.100:554/stream
+2026-01-14 13:50:48.016 | INFO     | app.services.alpr.detector:__init__:34 - Initializing VehicleDetector - Device: cuda
+2026-01-14 13:50:48.492 | INFO     | app.services.alpr.detector:_load_model:47 - YOLO model loaded on CPU
+2026-01-14 13:50:48.493 | INFO     | app.services.alpr.ocr_engine:__init__:29 - Initializing OCR Engine - Languages: ['en'], GPU: True
+2026-01-14 13:51:00.954 | SUCCESS  | app.services.alpr.ocr_engine:_load_reader:40 - EasyOCR reader loaded successfully
+2026-01-14 13:51:00.956 | INFO     | app.services.alpr.direction_detector:__init__:33 - DirectionDetector initialized - Cooldown: 5s
+2026-01-14 13:51:00.956 | INFO     | app.services.alpr.processor:__init__:41 - ALPR Processor initialized
+2026-01-14 13:51:00.961 | INFO     | app.services.alpr.processor:start:183 - Starting ALPR processor...
+2026-01-14 13:51:31.006 | INFO     | app.services.video.stream_handler:connect:48 - Connecting to IP camera: rtsp://username:password@192.168.1.100:554/stream
+2026-01-14 13:51:31.010 | ERROR    | app.services.video.stream_handler:connect:55 - Failed to open video stream
+2026-01-14 13:51:31.011 | ERROR    | app.services.alpr.processor:start:187 - Failed to connect to video stream
+2026-01-14 13:55:22.631 | INFO     | app.main:lifespan:69 - Shutting down application
+2026-01-14 13:55:22.633 | INFO     | app.services.websocket.stats_broadcaster:stop:131 - Stats broadcaster stopped
+2026-01-14 13:55:44.629 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-14 13:55:44.647 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 13:55:45.173 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 13:55:45.176 | INFO     | app.main:lifespan:54 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-14 13:55:45.177 | INFO     | app.main:create_storage_dirs:38 - Storage directories created
+2026-01-14 13:55:45.947 | INFO     | app.main:lifespan:57 - Database initialized
+2026-01-14 13:55:45.948 | INFO     | app.services.websocket.stats_broadcaster:start:113 - Stats broadcaster task created
+2026-01-14 13:55:45.949 | INFO     | app.main:lifespan:61 - Stats broadcaster started
+2026-01-14 13:55:45.950 | INFO     | app.services.websocket.stats_broadcaster:run:97 - Stats broadcaster started
+2026-01-14 13:59:28.040 | INFO     | app.main:lifespan:69 - Shutting down application
+2026-01-14 13:59:28.042 | INFO     | app.services.websocket.stats_broadcaster:stop:130 - Stats broadcaster stopped
+2026-01-14 15:34:30.523 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-14 15:34:30.531 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 15:34:49.203 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-14 15:34:49.210 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 15:34:49.593 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 15:34:49.596 | INFO     | app.main:lifespan:54 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-14 15:34:49.597 | INFO     | app.main:create_storage_dirs:38 - Storage directories created
+2026-01-14 15:34:49.838 | INFO     | app.main:lifespan:57 - Database initialized
+2026-01-14 15:34:49.839 | INFO     | app.services.websocket.stats_broadcaster:start:113 - Stats broadcaster task created
+2026-01-14 15:34:49.840 | INFO     | app.main:lifespan:61 - Stats broadcaster started
+2026-01-14 15:34:49.840 | INFO     | app.services.websocket.stats_broadcaster:run:97 - Stats broadcaster started
+2026-01-14 15:44:35.786 | INFO     | app.services.alpr.service_manager:start:145 - Starting ALPR service...
+2026-01-14 15:44:35.791 | SUCCESS  | app.services.alpr.service_manager:start:150 - ALPR service started
+2026-01-14 15:44:35.799 | INFO     | app.services.alpr.service_manager:run_processor:131 - Starting ALPR processor in background...
+2026-01-14 15:44:35.801 | INFO     | app.services.video.stream_handler:__init__:30 - VideoStreamHandler initialized for: rtsp://username:password@192.168.1.100:554/stream
+2026-01-14 15:44:35.802 | INFO     | app.services.alpr.detector:__init__:34 - Initializing VehicleDetector - Device: cuda
+2026-01-14 15:44:36.204 | INFO     | app.services.alpr.detector:_load_model:47 - YOLO model loaded on CPU
+2026-01-14 15:44:36.206 | INFO     | app.services.alpr.ocr_engine:__init__:29 - Initializing OCR Engine - Languages: ['en'], GPU: True
+2026-01-14 15:47:53.321 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-14 15:47:53.324 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 15:48:05.210 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-14 15:48:05.213 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 15:48:05.521 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-14 15:48:05.523 | INFO     | app.main:lifespan:54 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-14 15:48:05.524 | INFO     | app.main:create_storage_dirs:38 - Storage directories created
+2026-01-14 15:48:05.751 | INFO     | app.main:lifespan:57 - Database initialized
+2026-01-14 15:48:05.752 | INFO     | app.services.websocket.stats_broadcaster:start:113 - Stats broadcaster task created
+2026-01-14 15:48:05.752 | INFO     | app.main:lifespan:61 - Stats broadcaster started
+2026-01-14 15:48:05.752 | INFO     | app.services.websocket.stats_broadcaster:run:97 - Stats broadcaster started
+2026-01-14 15:48:20.612 | INFO     | app.services.alpr.service_manager:start:145 - Starting ALPR service...
+2026-01-14 15:48:20.613 | SUCCESS  | app.services.alpr.service_manager:start:150 - ALPR service started
+2026-01-14 15:48:20.615 | INFO     | app.services.alpr.service_manager:run_processor:131 - Starting ALPR processor in background...
+2026-01-14 15:48:20.617 | INFO     | app.services.video.stream_handler:__init__:30 - VideoStreamHandler initialized for: rtsp://username:password@192.168.1.100:554/stream
+2026-01-14 15:48:20.618 | INFO     | app.services.alpr.detector:__init__:34 - Initializing VehicleDetector - Device: cuda
+2026-01-14 15:48:20.807 | INFO     | app.services.alpr.detector:_load_model:47 - YOLO model loaded on CPU
+2026-01-14 15:48:20.807 | INFO     | app.services.alpr.ocr_engine:__init__:29 - Initializing OCR Engine - Languages: ['en'], GPU: True
+2026-01-14 15:48:29.329 | SUCCESS  | app.services.alpr.ocr_engine:_load_reader:40 - EasyOCR reader loaded successfully
+2026-01-14 15:48:29.331 | INFO     | app.services.alpr.direction_detector:__init__:33 - DirectionDetector initialized - Cooldown: 5s
+2026-01-14 15:48:29.332 | INFO     | app.services.alpr.processor:__init__:41 - ALPR Processor initialized
+2026-01-14 15:48:29.336 | INFO     | app.services.alpr.processor:start:183 - Starting ALPR processor...
+2026-01-14 15:48:59.395 | INFO     | app.services.video.stream_handler:connect:48 - Connecting to IP camera: rtsp://username:password@192.168.1.100:554/stream
+2026-01-14 15:48:59.400 | ERROR    | app.services.video.stream_handler:connect:55 - Failed to open video stream
+2026-01-14 15:48:59.401 | ERROR    | app.services.alpr.processor:start:187 - Failed to connect to video stream
+2026-01-14 15:57:06.888 | INFO     | app.main:lifespan:69 - Shutting down application
+2026-01-14 15:57:06.906 | INFO     | app.services.websocket.stats_broadcaster:stop:130 - Stats broadcaster stopped
+2026-01-15 14:02:30.464 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-15 14:02:30.471 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-15 14:02:48.627 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-15 14:02:48.631 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-15 14:02:49.155 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-15 14:02:49.158 | INFO     | app.main:lifespan:54 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-15 14:02:49.158 | INFO     | app.main:create_storage_dirs:38 - Storage directories created
+2026-01-15 14:02:49.562 | INFO     | app.main:lifespan:57 - Database initialized
+2026-01-15 14:02:49.563 | INFO     | app.services.websocket.stats_broadcaster:start:113 - Stats broadcaster task created
+2026-01-15 14:02:49.563 | INFO     | app.main:lifespan:61 - Stats broadcaster started
+2026-01-15 14:02:49.564 | INFO     | app.services.websocket.stats_broadcaster:run:97 - Stats broadcaster started
+2026-01-15 14:09:56.855 | INFO     | app.main:lifespan:69 - Shutting down application
+2026-01-15 14:09:56.857 | INFO     | app.services.websocket.stats_broadcaster:stop:130 - Stats broadcaster stopped
+2026-01-15 15:31:25.765 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-15 15:31:25.774 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-15 15:31:43.852 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-15 15:31:43.857 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-15 15:31:44.610 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-15 15:31:44.611 | INFO     | app.main:lifespan:54 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-15 15:31:44.612 | INFO     | app.main:create_storage_dirs:38 - Storage directories created
+2026-01-15 15:31:44.891 | INFO     | app.main:lifespan:57 - Database initialized
+2026-01-15 15:31:44.892 | INFO     | app.services.websocket.stats_broadcaster:start:113 - Stats broadcaster task created
+2026-01-15 15:31:44.892 | INFO     | app.main:lifespan:61 - Stats broadcaster started
+2026-01-15 15:31:44.893 | INFO     | app.services.websocket.stats_broadcaster:run:97 - Stats broadcaster started
+2026-01-15 16:05:16.887 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-15 16:05:16.906 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-15 16:05:34.649 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-15 16:05:34.654 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-15 16:05:35.220 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-15 16:05:35.224 | INFO     | app.main:lifespan:54 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-15 16:05:35.226 | INFO     | app.main:create_storage_dirs:38 - Storage directories created
+2026-01-15 16:05:35.562 | INFO     | app.main:lifespan:57 - Database initialized
+2026-01-15 16:05:35.563 | INFO     | app.services.websocket.stats_broadcaster:start:113 - Stats broadcaster task created
+2026-01-15 16:05:35.563 | INFO     | app.main:lifespan:61 - Stats broadcaster started
+2026-01-15 16:05:35.564 | INFO     | app.services.websocket.stats_broadcaster:run:97 - Stats broadcaster started
+2026-01-15 16:17:40.444 | INFO     | app.main:lifespan:69 - Shutting down application
+2026-01-15 16:17:40.546 | INFO     | app.services.websocket.stats_broadcaster:stop:130 - Stats broadcaster stopped
+2026-01-16 06:22:55.287 | INFO     | app.core.error_handlers:register_error_handlers:142 - Error handlers registered
+2026-01-16 06:23:14.153 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-16 06:23:14.161 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-16 06:23:17.152 | INFO     | app.core.error_handlers:register_error_handlers:142 - Error handlers registered
+2026-01-16 06:23:30.745 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-16 06:23:30.751 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-16 06:23:31.119 | INFO     | app.core.error_handlers:register_error_handlers:142 - Error handlers registered
+2026-01-16 06:23:31.161 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-16 06:23:31.163 | INFO     | app.main:lifespan:50 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-16 06:23:31.163 | INFO     | app.main:create_storage_dirs:36 - Storage directories created
+2026-01-16 06:23:31.331 | INFO     | app.main:lifespan:53 - Database initialized
+2026-01-16 06:23:31.332 | INFO     | app.services.websocket.stats_broadcaster:start:113 - Stats broadcaster task created
+2026-01-16 06:23:31.332 | INFO     | app.main:lifespan:56 - Stats broadcaster started
+2026-01-16 06:23:31.333 | INFO     | app.services.websocket.stats_broadcaster:run:97 - Stats broadcaster started
+2026-01-16 06:24:17.386 | ERROR    | app.core.error_handlers:database_exception_handler:91 - Database error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "vehicle_logs" violates foreign key constraint "vehicle_logs_license_plate_fkey"
+DETAIL:  Key (license_plate)=(TEST123) is not present in table "vehicles".
+
+[SQL: INSERT INTO vehicle_logs (license_plate, event_type, image_path, confidence, camera_id) VALUES (%(license_plate)s, %(event_type)s, %(image_path)s, %(confidence)s, %(camera_id)s) RETURNING vehicle_logs.id, vehicle_logs.timestamp]
+[parameters: {'license_plate': 'TEST123', 'event_type': 'ENTRY', 'image_path': None, 'confidence': 0.95, 'camera_id': None}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-01-16 06:28:45.514 | INFO     | app.main:lifespan:64 - Shutting down application
+2026-01-16 06:28:45.515 | INFO     | app.services.websocket.stats_broadcaster:stop:130 - Stats broadcaster stopped
+2026-01-16 06:28:52.988 | INFO     | app.core.error_handlers:register_error_handlers:142 - Error handlers registered
+2026-01-16 06:29:01.998 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-16 06:29:02.004 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-16 06:29:02.399 | INFO     | app.core.error_handlers:register_error_handlers:142 - Error handlers registered
+2026-01-16 06:29:02.424 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-16 06:29:02.426 | INFO     | app.main:lifespan:50 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-16 06:29:02.426 | INFO     | app.main:create_storage_dirs:36 - Storage directories created
+2026-01-16 06:29:02.518 | INFO     | app.main:lifespan:53 - Database initialized
+2026-01-16 06:29:02.519 | INFO     | app.services.websocket.stats_broadcaster:start:113 - Stats broadcaster task created
+2026-01-16 06:29:02.519 | INFO     | app.main:lifespan:56 - Stats broadcaster started
+2026-01-16 06:29:02.520 | INFO     | app.services.websocket.stats_broadcaster:run:97 - Stats broadcaster started
+2026-01-16 06:37:25.421 | INFO     | app.main:lifespan:64 - Shutting down application
+2026-01-16 06:37:25.455 | INFO     | app.services.websocket.stats_broadcaster:stop:130 - Stats broadcaster stopped
+2026-01-16 10:02:23.260 | INFO     | app.core.error_handlers:register_error_handlers:142 - Error handlers registered
+2026-01-16 10:02:33.539 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-16 10:02:33.549 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-16 10:02:35.773 | INFO     | app.core.error_handlers:register_error_handlers:142 - Error handlers registered
+2026-01-16 10:02:46.131 | INFO     | app.services.alpr.service_manager:__init__:25 - ALPR Service Manager initialized
+2026-01-16 10:02:46.137 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-16 10:02:46.576 | INFO     | app.core.error_handlers:register_error_handlers:142 - Error handlers registered
+2026-01-16 10:02:46.622 | INFO     | app.services.websocket.manager:__init__:26 - WebSocket Manager initialized
+2026-01-16 10:02:46.624 | INFO     | app.main:lifespan:50 - Starting ALPR Vehicle Tracking System v1.0.0
+2026-01-16 10:02:46.625 | INFO     | app.main:create_storage_dirs:36 - Storage directories created
+2026-01-16 10:02:46.894 | INFO     | app.main:lifespan:53 - Database initialized
+2026-01-16 10:02:46.898 | INFO     | app.services.websocket.stats_broadcaster:start:113 - Stats broadcaster task created
+2026-01-16 10:02:46.899 | INFO     | app.main:lifespan:56 - Stats broadcaster started
+2026-01-16 10:02:46.900 | INFO     | app.services.websocket.stats_broadcaster:run:97 - Stats broadcaster started
+2026-01-16 10:03:15.047 | INFO     | app.services.alpr.service_manager:start:145 - Starting ALPR service...
+2026-01-16 10:03:15.048 | SUCCESS  | app.services.alpr.service_manager:start:150 - ALPR service started
+2026-01-16 10:03:15.051 | INFO     | app.services.alpr.service_manager:run_processor:131 - Starting ALPR processor in background...
+2026-01-16 10:03:15.054 | INFO     | app.services.video.stream_handler:__init__:30 - VideoStreamHandler initialized for: http://192.168.0.101:8080/video?quality=80
+2026-01-16 10:03:15.057 | INFO     | app.services.alpr.detector:__init__:34 - Initializing VehicleDetector - Device: cuda
+2026-01-16 10:03:15.429 | INFO     | app.services.alpr.detector:_load_model:47 - YOLO model loaded on CPU
+2026-01-16 10:03:15.434 | INFO     | app.services.alpr.ocr_engine:__init__:29 - Initializing OCR Engine - Languages: ['en'], GPU: True
+2026-01-16 10:03:22.918 | SUCCESS  | app.services.alpr.ocr_engine:_load_reader:40 - EasyOCR reader loaded successfully
+2026-01-16 10:03:22.919 | INFO     | app.services.alpr.direction_detector:__init__:33 - DirectionDetector initialized - Cooldown: 5s
+2026-01-16 10:03:22.920 | INFO     | app.services.alpr.processor:__init__:41 - ALPR Processor initialized
+2026-01-16 10:03:22.924 | INFO     | app.services.alpr.processor:start:183 - Starting ALPR processor...
+2026-01-16 10:03:23.581 | INFO     | app.services.video.stream_handler:connect:48 - Connecting to IP camera: http://192.168.0.101:8080/video?quality=80
+2026-01-16 10:03:23.584 | SUCCESS  | app.services.video.stream_handler:connect:64 - Stream connected - Resolution: 1920x1080, FPS: 25
+2026-01-16 10:03:23.584 | SUCCESS  | app.services.alpr.processor:start:191 - ALPR processor started
+2026-01-16 10:09:06.455 | INFO     | app.services.alpr.processor:start:210 - Processed 1000 frames
+2026-01-16 10:10:57.096 | WARNING  | app.services.video.stream_handler:read_frame:88 - Failed to read frame from stream
+2026-01-16 10:10:57.098 | WARNING  | app.services.alpr.processor:start:198 - Failed to read frame, attempting reconnect...
+2026-01-16 10:10:57.099 | INFO     | app.services.video.stream_handler:reconnect:118 - Attempting to reconnect to stream...
+2026-01-16 10:10:57.107 | INFO     | app.services.video.stream_handler:disconnect:130 - Video stream disconnected
+2026-01-16 10:11:02.151 | INFO     | app.services.video.stream_handler:connect:48 - Connecting to IP camera: http://192.168.0.101:8080/video?quality=80
+2026-01-16 10:11:02.152 | ERROR    | app.services.video.stream_handler:connect:55 - Failed to open video stream
+2026-01-16 10:11:02.152 | ERROR    | app.services.alpr.processor:start:200 - Failed to reconnect to stream
+2026-01-16 10:11:02.153 | INFO     | app.services.alpr.processor:stop:223 - Stopping ALPR processor...
+2026-01-16 10:11:02.153 | INFO     | app.services.video.stream_handler:disconnect:130 - Video stream disconnected
+2026-01-16 10:11:02.154 | INFO     | app.services.alpr.processor:stop:226 - ALPR processor stopped
+2026-01-16 10:12:06.705 | INFO     | app.main:lifespan:64 - Shutting down application
+2026-01-16 10:12:06.710 | INFO     | app.services.websocket.stats_broadcaster:stop:130 - Stats broadcaster stopped
